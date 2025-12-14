@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Scoreboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <h2 id="venue-name">Rapture Stadium</h2>
+    </div>
+    <div clas="timer-section">
+        <h3>Game Timer</h3>
+        <h3 id="timer">00:00</h3>
+        <button class="timer-button" onclick="toggleTimer()">Start/Stop</button>
+    </div>
+    <div class="container">
+        <div class="team">
+            <h3>HOME</h3>
+            <h4 id="home-score">00</h4>
+            <div class="buttons">
+                <button onclick="incrementHome(1)">+1</button>
+                <button onclick="incrementHome(2)">+2</button>
+                <button onclick="incrementHome(3)">+3</button>
+            </div>
+            <div class="fouls-marker">
+                <h4>FOULS</h4>
+                <h4 id="home-fouls-display">00</h4>
+                <button onclick="incrementHomeFouls()">Add Foul</button>
+            </div>
+            <div class="passes-marker">
+                <h4>PASSES</h4>
+                <h4 id="home-passes-display">00</h4>
+                <button onclick="incrementHomePasses ()">Add Pass</button>
+            </div>
+        </div>
+        <div class="team">
+            <h3>GUEST</h3>
+            <h4 id="guest-score">00</h4>
+            <div class="buttons">
+                <button onclick="incrementGuest(1)">+1</button>
+                <button onclick="incrementGuest(2)">+2</button>
+                <button onclick="incrementGuest(3)">+3</button>
+            </div>
+                <div class="fouls-marker">
+                <h4>FOULS</h4>
+                <h4 id="guest-fouls-display">00</h4>
+                <button onclick="incrementGuestFouls()">Add Foul</button>
+            </div>
+            <div class="passes-marker">
+                <h4>PASSES</h4>
+                <h4 id="guest-passes-display">00</h4>
+                <button onclick="incrementGuestPasses ()">Add Pass</button>
+            </div>
+        </div>
+    </div>
+    <div>
+        <button id="new-btn" onclick="resetGame()">New Game</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

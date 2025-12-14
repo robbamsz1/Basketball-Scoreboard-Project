@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* === VENUE NAME === */
+#venue-name {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* === TIMER SECTION === */
+.timer-section {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 20px 40px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    text-align: center;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.timer-section h3:first-child {
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    color: #aaaaaa;
+}
+
+#timer {
+    font-family: 'Orbitron', monospace;
+    font-size: 48px;
+    font-weight: 900;
+    color: #00ff00;
+    text-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+    margin-bottom: 15px;
+}
+
+.timer-button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.timer-button:hover {
+    background: #218838;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.timer-button:active {
+    transform: translateY(0);
+}
+
+/* === SCOREBOARD CONTAINER === */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 900px;
+    margin-bottom: 30px;
+}
+
+/* === TEAM SECTIONS === */
+.team {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 30px;
+    border-radius: 20px;
+    flex: 1;
+    text-align: center;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.team h3 {
+    font-size: 24px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* === SCORE DISPLAY === */
+.score-display {
+    font-family: 'Orbitron', monospace;
+    font-size: 80px;
+    font-weight: 900;
+    color: #ff6b6b;
+    text-shadow: 0 0 20px rgba(255, 107, 107, 0.6);
+    margin-bottom: 20px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    border: 2px solid rgba(255, 107, 107, 0.4);
+    transition: all 0.3s ease;
+}
+
+/* === LEADER HIGHLIGHTING === */
+.leader {
+    color: #ffd700 !important;
+    text-shadow: 0 0 30px rgba(255, 215, 0, 0.8) !important;
+    transform: scale(1.05);
+    border-color: rgba(255, 215, 0, 0.6) !important;
+}
+
+/* === SCORE BUTTONS === */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.buttons button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 60px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.buttons button:hover {
+    background: #0056b3;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.buttons button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* === STATS SECTIONS (FOULS & PASSES) === */
+.fouls-marker,
+.passes-marker {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.fouls-marker h4:first-child,
+.passes-marker h4:first-child {
+    font-size: 14px;
+    color: #aaaaaa;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.fouls-marker h4:nth-child(2),
+.passes-marker h4:nth-child(2) {
+    font-family: 'Orbitron', monospace;
+    font-size: 32px;
+    color: #00bcd4;
+    margin-bottom: 10px;
+}
+
+.fouls-marker button,
+.passes-marker button {
+    background: #6c757d;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.fouls-marker button:hover,
+.passes-marker button:hover {
+    background: #545b62;
+    transform: translateY(-2px);
+}
+
+/* === NEW GAME BUTTON === */
+.reset-section {
+    text-align: center;
+}
+
+#new-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+#new-btn:hover {
+    background: #c82333;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+#new-btn:active {
+    transform: translateY(0);
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .score-display {
+        font-size: 60px;
+    }
+    
+    #venue-name {
+        font-size: 22px;
+    }
+    
+    #timer {
+        font-size: 36px;
+    }
+}
